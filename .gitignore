@@ -1,0 +1,8 @@
+*.parquet
+data/raw/*
+!data/raw/ministers/
+data/interim/positives_audit.csv
+logs/
+manuscript/
+__pycache__/
+.DS_Store

@@ -1,0 +1,51 @@
+ministry_code,minister,start,end,academic,academic_basis
+ypepth,Konstantinos Arvanitopoulos,2012-06-21,2014-06-10,1,Professor of International Relations (Panteion University)
+ypepth,Nikos Filis,2015-09-23,2016-11-05,0,Journalist
+ypepth,Kostas Gavroglou,2016-11-05,2019-07-09,1,Professor of History of Science (University of Athens)
+ypepth,Niki Kerameus,2019-07-09,2023-06-27,0,Lawyer
+ypepth,Kyriakos Pierrakakis,2023-06-27,2025-03-15,0,Researcher/policy analyst (no faculty post)
+ypepth,Sofia Zacharaki,2025-03-15,2030-01-01,0,Politician (no faculty post)
+yyka,Adonis Georgiadis,2013-06-25,2014-06-10,0,Politician/publisher
+yyka,Makis Voridis,2014-06-10,2015-01-27,0,Lawyer
+yyka,Andreas Xanthos,2015-09-23,2019-07-09,0,Physician
+yyka,Vasilis Kikilias,2019-07-09,2021-08-31,0,Physician
+yyka,Thanos Plevris,2021-08-31,2023-05-26,0,Lawyer
+yyka,Michalis Chrysochoidis,2023-06-27,2024-01-04,0,Politician
+yyka,Adonis Georgiadis,2024-01-04,2030-01-01,0,Politician/publisher
+ministryofjustice,Antonis Roupakiotis,2012-06-21,2013-06-25,0,Lawyer
+ministryofjustice,Nikos Paraskevopoulos,2015-09-23,2016-11-05,1,Professor of Criminal Law (Aristotle University of Thessaloniki)
+ministryofjustice,Stavros Kontonis,2016-11-05,2018-08-29,0,Lawyer
+ministryofjustice,Kostas Tsiaras,2019-07-09,2021-08-31,0,Lawyer
+ministryofjustice,Giorgos Floridis,2023-06-27,2030-01-01,0,Politician/economist (no faculty post)
+minfin,Euclid Tsakalotos,2015-07-17,2019-07-09,1,Professor of Economics (Athens University of Economics and Business)
+minfin,Christos Staikouras,2019-07-09,2023-05-26,1,Assistant/Associate Professor of Finance (Athens University of Economics and Business)
+minfin,Kostis Hatzidakis,2023-06-27,2025-03-15,0,Politician (no faculty post)
+minfin,Kyriakos Pierrakakis,2025-03-15,2030-01-01,0,Researcher/policy analyst (no faculty post)
+ypoian,Giorgos Stathakis,2015-01-27,2018-08-29,1,Professor of Political Economy (University of Crete)
+ypoian,Adonis Georgiadis,2019-07-09,2023-06-27,0,Politician/publisher
+ypoian,Takis Theodorikakos,2025-03-15,2030-01-01,0,Politician/pollster
+mindefence,Dimitris Avramopoulos,2013-06-25,2014-11-04,0,Diplomat/politician
+mindefence,Panos Kammenos,2015-01-27,2019-01-14,0,Politician
+mindefence,Nikos Dendias,2023-06-27,2030-01-01,0,Lawyer
+digitalandbrief,Kyriakos Pierrakakis,2019-07-09,2023-06-27,0,Researcher/policy analyst (no faculty post)
+digitalandbrief,Dimitris Papastergiou,2023-06-27,2030-01-01,0,Engineer/politician
+ypes,Giannis Michelakis,2013-06-25,2014-06-10,0,Politician
+ypes,Takis Theodorikakos,2019-07-09,2021-01-04,0,Politician/pollster
+ypes,Makis Voridis,2021-01-04,2023-06-27,0,Lawyer
+minlab,Effie Achtsioglou,2016-11-05,2019-07-09,0,Labour-law researcher (no faculty post)
+minlab,Kostis Hatzidakis,2021-01-04,2023-06-27,0,Politician (no faculty post)
+minlab,Niki Kerameus,2025-03-15,2030-01-01,0,Lawyer
+minreform,Antonis Manitakis,2012-06-21,2013-06-25,1,Professor of Constitutional Law (Aristotle University of Thessaloniki)
+minreform,Kyriakos Mitsotakis,2013-06-25,2015-01-27,0,Banker/consultant
+yme,Michalis Chrysochoidis,2013-06-25,2015-01-27,0,Politician
+yme,Kostas Karamanlis,2019-07-09,2023-03-01,0,Politician
+ynanp,Kostis Mousouroulis,2012-06-21,2014-06-10,0,Politician
+ypaat,Makis Voridis,2019-07-09,2021-01-04,0,Lawyer
+ypaat,Georgios Georgantas,2022-02-08,2023-05-25,0,Lawyer
+minenv,Giorgos Stathakis,2018-08-29,2019-07-09,1,Professor of Political Economy (University of Crete)
+cultureathl,Aristeidis Baltas,2015-09-23,2016-11-05,1,Professor of Philosophy (National Technical University of Athens)
+yptp,Nikos Dendias,2012-06-21,2014-06-10,0,Lawyer
+yptp,Michalis Chrysochoidis,2019-07-09,2021-08-31,0,Politician
+civilprotection,Christos Stylianides,2021-09-01,2023-05-26,0,Politician/dentist
+immigration,Thanos Plevris,2025-06-27,2030-01-01,0,Lawyer
+koinsynoik,Sofia Zacharaki,2023-06-27,2025-03-15,0,Politician
