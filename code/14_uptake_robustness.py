@@ -21,7 +21,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-ROOT = Path("/Users/moses/WorkPlaces/Sharebox3/WorkingProjects/2. Projects/SocSci_Nets/GreekSciencePolicy")
+ROOT = Path(__file__).resolve().parents[1]
 PROC, INTERIM, TXT = ROOT / "data/processed", ROOT / "data/interim", ROOT / "data/raw/fek/txt"
 KS, THRESHOLDS, DF_MAX = (4, 5, 6), (1, 2, 3), 20
 

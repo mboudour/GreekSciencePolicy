@@ -1,0 +1,45 @@
+N 34017 pos 855 placebo 23.0 rate 0.0251 pl 0.00068
+ACAD n 164 inst 21 union 143 pos 16 inst pos 4 articles 87 bills 12 pos arts 11 pos bills 4
+pos per bill {'482': 3, '582': 3, '723': 3, '874': 7}
+rates {'acad_individual': 0.0339, 'acad_institution': 0.1905, 'acad_union': 0.0839, 'individual': 0.0225, 'other_organised': 0.0426, 'student': 0.0178} acad 0.0976
+placebo single draw by grp {'n': {'acad_individual': 1090, 'acad_org': 164, 'individual': 28687, 'other_organised': 3403, 'student': 673}, 'up': {'acad_individual': 37, 'acad_org': 16, 'individual': 645, 'other_organised': 145, 'student': 12}, 'pl': {'acad_individual': 0.0, 'acad_org': 1.0, 'individual': 8.0, 'other_organised': 13.0, 'student': 1.0}}
+main           0.0649 [0.0223,0.1076] p=0.0029
+no lnew        0.0586 [0.0156,0.1015] p=0.0075
+no controls    0.0636 [0.0252,0.1020] p=0.0012
+art FE         0.0486 [0.0074,0.0899] p=0.0208
+inst 0.1424 [-0.0227,0.3076] p=0.0909  union 0.0530 [0.0077,0.0983] p=0.0219
+SCI n 4789 bills 51 acad 86 pos 10 raw acad 0.1163 ind 0.0196
+SCI   0.0710 [0.0031,0.1389] p=0.0405
+NSCI  0.0541 [-0.0024,0.1106] p=0.0607 n 29228 acad 78 pos 6
+inter 0.0209 [-0.0588,0.1007] p=0.6070
+AME
+                  dy/dx  Std. Err.       z  Pr(>|z|)  Conf. Int. Low  Cont. Int. Hi.
+acad_org         0.0446     0.0079  5.6326    0.0000          0.0291          0.0602
+C(G)[T.Samaras] -0.0148     0.0076 -1.9528    0.0508         -0.0296          0.0001
+C(G)[T.Tsipras] -0.0150     0.0098 -1.5286    0.1264         -0.0342          0.0042
+OR 8.34 [3.93, 17.66] logit n 33937
+Samaras n 7853 acad 80 pos 7 0.0410 [0.0023,0.0797] p=0.0377
+Tsipras n 15545 acad 72 pos 9 0.1018 [0.0275,0.1761] p=0.0072
+Mitsotakis n 10619 acad 12 pos 0 -0.0046 [-0.0682,0.0589] p=0.8861
+dedup n 27513 removed 6504 acad 161 pos 16
+dedup bill 0.0671 [0.0243,0.1099] p=0.0021  art 0.0544 [0.0125,0.0962] p=0.0108
+LOBO n 12 min 0.0490 max 0.0764 maxp 0.0171
+     b         e         p
+0  164  0.068174  0.002970
+5  582  0.052823  0.016261
+8  723  0.063093  0.016390
+9  874  0.076368  0.017115
+deletion l_org -0.0044 [-0.0695,0.0606] p=0.8943 arts with acad 90 deleted 3
+other del coefs {'l_ai': np.float64(0.354), 'l_oth': np.float64(0.306), 'l_st': np.float64(0.128), 'l_ind': np.float64(0.444)}
+                    all     cu      r
+acad_institution     35     21  0.600
+acad_union          191    143  0.749
+acad_individual    2129   1090  0.512
+student             863    673  0.780
+other_organised    4845   3403  0.702
+individual        52616  28687  0.545
+acad org by gov x status {('Mitsotakis', 'coarse'): 51, ('Mitsotakis', 'del'): 0, ('Mitsotakis', 'm'): 12, ('Samaras', 'del'): 7, ('Samaras', 'm'): 80, ('Tsipras', 'del'): 4, ('Tsipras', 'm'): 72}
+WCR b=0.0649 t=2.983 p=0.1024
+WCU p=0.0001
+WCR-Webb p=0.0742
+treated clusters (bills with acad comments): 12

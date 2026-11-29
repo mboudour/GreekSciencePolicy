@@ -20,7 +20,7 @@ import pandas as pd
 import requests
 from pypdf import PdfReader
 
-ROOT = Path("/Users/moses/WorkPlaces/Sharebox3/WorkingProjects/2. Projects/SocSci_Nets/GreekSciencePolicy")
+ROOT = Path(__file__).resolve().parents[1]
 FEK = ROOT / "data/raw/fek"
 INTERIM, PROC = ROOT / "data/interim", ROOT / "data/processed"
 URL = "https://api.et.gr/apiLAW/1/{y}/{n}/pdf"

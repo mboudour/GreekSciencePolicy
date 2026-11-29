@@ -20,7 +20,7 @@ from urllib.parse import urljoin
 import requests
 from bs4 import BeautifulSoup
 
-ROOT = Path("/Users/moses/WorkPlaces/Sharebox3/WorkingProjects/2. Projects/SocSci_Nets/GreekSciencePolicy")
+ROOT = Path(__file__).resolve().parents[1]
 HTML = ROOT / "data/raw/parliament/listing_html"
 OUT = ROOT / "data/interim/parliament_listing.csv"
 BASE = "https://www.hellenicparliament.gr/Nomothetiko-Ergo/Anazitisi-Nomothetikou-Ergou"

@@ -6,7 +6,7 @@ Run from anywhere:
 """
 from pathlib import Path
 
-ROOT = Path("/Users/moses/WorkPlaces/Sharebox3/WorkingProjects/2. Projects/SocSci_Nets/GreekSciencePolicy")
+ROOT = Path(__file__).resolve().parents[1]
 
 DIRS = [
     "code",                          # all scripts, numbered by pipeline step

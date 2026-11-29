@@ -8,7 +8,7 @@ from pathlib import Path
 
 from pypdf import PdfReader
 
-ROOT = Path("/Users/moses/WorkPlaces/Sharebox3/WorkingProjects/2. Projects/SocSci_Nets/GreekSciencePolicy")
+ROOT = Path(__file__).resolve().parents[1]
 PDFS = ROOT / "data/raw/parliament/bill_pdfs"
 TXT = ROOT / "data/raw/parliament/bill_txt"
 LOG = ROOT / "logs/scanned_pages.txt"

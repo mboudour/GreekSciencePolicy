@@ -30,7 +30,7 @@ import pandas as pd
 import requests
 from bs4 import BeautifulSoup
 
-ROOT = Path("/Users/moses/WorkPlaces/Sharebox3/WorkingProjects/2. Projects/SocSci_Nets/GreekSciencePolicy")
+ROOT = Path(__file__).resolve().parents[1]
 PROC, INTERIM, PAGES = ROOT / "data/processed", ROOT / "data/interim", ROOT / "data/raw/parliament/bill_pages"
 BASE = "https://www.hellenicparliament.gr/Nomothetiko-Ergo/Anazitisi-Nomothetikou-Ergou"
 HEADERS = {"User-Agent": "Academic research (Northwestern University; Moses.Boudourides@northwestern.edu)"}

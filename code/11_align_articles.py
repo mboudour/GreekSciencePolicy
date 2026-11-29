@@ -28,7 +28,7 @@ import pandas as pd
 from scipy.optimize import linear_sum_assignment
 from sklearn.feature_extraction.text import TfidfVectorizer
 
-ROOT = Path("/Users/moses/WorkPlaces/Sharebox3/WorkingProjects/2. Projects/SocSci_Nets/GreekSciencePolicy")
+ROOT = Path(__file__).resolve().parents[1]
 PROC, INTERIM, TXT = ROOT / "data/processed", ROOT / "data/interim", ROOT / "data/raw/fek/txt"
 MIN_SCORE = 0.30
 GOVERNMENTS = [  # (start date, label)

@@ -11,7 +11,7 @@ from pathlib import Path
 import requests
 from pypdf import PdfReader
 
-ROOT = Path("/Users/moses/WorkPlaces/Sharebox3/WorkingProjects/2. Projects/SocSci_Nets/GreekSciencePolicy")
+ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "data/raw/fek/test"
 HEADERS = {"User-Agent": "Academic research (Northwestern University; Moses.Boudourides@northwestern.edu)"}
 TESTS = [(3832, 2010), (4310, 2014), (4485, 2017), (4957, 2022)]  # (law number, year)

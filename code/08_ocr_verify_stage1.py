@@ -22,7 +22,7 @@ from pathlib import Path
 import pandas as pd
 from rapidfuzz import fuzz
 
-ROOT = Path("/Users/moses/WorkPlaces/Sharebox3/WorkingProjects/2. Projects/SocSci_Nets/GreekSciencePolicy")
+ROOT = Path(__file__).resolve().parents[1]
 RAW = ROOT / "data/raw/parliament"
 INTERIM, PROC = ROOT / "data/interim", ROOT / "data/processed"
 OCR_DIR = RAW / "bill_txt_ocr10"

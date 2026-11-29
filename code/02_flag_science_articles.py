@@ -21,7 +21,7 @@ from pathlib import Path
 
 import pandas as pd
 
-ROOT = Path("/Users/moses/WorkPlaces/Sharebox3/WorkingProjects/2. Projects/SocSci_Nets/GreekSciencePolicy")
+ROOT = Path(__file__).resolve().parents[1]
 PARQUET = ROOT / "data/raw/opengov/hf_v3/archive_version.parquet"
 INTERIM = ROOT / "data/interim"
 PROCESSED = ROOT / "data/processed"

@@ -17,7 +17,7 @@ from pathlib import Path
 import pandas as pd
 from huggingface_hub import HfApi, hf_hub_download
 
-ROOT = Path("/Users/moses/WorkPlaces/Sharebox3/WorkingProjects/2. Projects/SocSci_Nets/GreekSciencePolicy")
+ROOT = Path(__file__).resolve().parents[1]
 PARL_DIR = ROOT / "data/raw/parliament"
 NOMOS_DIR = ROOT / "data/raw/fek/nomos"
 LOG = ROOT / "logs/legislation_summary.txt"
