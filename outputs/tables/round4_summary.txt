@@ -1,0 +1,16 @@
+main 0.0649 [0.0223,0.1076] p=0.0029
+sci coef 0.0069 [-0.0045,0.0183] p=0.2369
+acad-other diff 0.06776262818716038 [[0.0221, 0.1134]] 0.0035989288824346357
+acad-acadind diff 0.06389366225293806 [[0.0131, 0.1146]] 0.013609312736099291
+placebo-adjusted 0.0599 [0.0141,0.1058] p=0.0105
+placebo as outcome 0.0050 [-0.0014,0.0114] p=0.1268
+cells 3085 acad cells 95 acad pos cells 12 0.0378 [-0.0226,0.0982] p=0.2200
+RI b0 0.0649 p_two=0.0002 p_one=0.0002 perm sd 0.0164
+acad_min interaction with gov interactions 0.0973 [-0.0277,0.2222] p=0.1270
+acad_min interaction alone 0.0361 [-0.0414,0.1137] p=0.3612
+acad_min laws by gov {('Mitsotakis', 0.0): 41, ('Mitsotakis', 1.0): 2, ('Samaras', 0.0): 10, ('Samaras', 1.0): 4, ('Tsipras', 0.0): 10, ('Tsipras', 1.0): 13}
+Cox n 830
+sam HR 0.371 [0.305,0.450] p=0.0000
+tsip HR 0.604 [0.510,0.714] p=0.0000
+sci HR 1.135 [0.710,1.813] p=0.5970
+median days by G {'Samaras': 26.0, 'Tsipras': 14.0, 'Mitsotakis': 10.0} max days 373.0 >400 0

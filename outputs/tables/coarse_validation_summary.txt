@@ -1,0 +1,35 @@
+uptake rate by K, t (six consultations):
+up_k4_t1    0.0342
+up_k4_t2    0.0150
+up_k4_t3    0.0101
+up_k5_t1    0.0189
+up_k5_t2    0.0112
+up_k5_t3    0.0078
+up_k6_t1    0.0146
+up_k6_t2    0.0093
+up_k6_t3    0.0064
+
+group                         other_sample  acad_org  All
+code                                                     
+contrary_or_deletion_request             4         0    4
+proposal_cued_overlap                   13         0   13
+shared_wording                          47         1   48
+short_overlap                           21         0   21
+statutory_quotation                    152        12  164
+substantial_reuse_no_cue                19         0   19
+All                                    256        13  269
+
+ consultation_id  article_id  comment_row_id         category  uptake_count  longest_span_words  share_in_other_laws  other_comments_sharing  proposal_cue                code
+             134        3223           64080       acad_union             7                   9                0.000                      22         False statutory_quotation
+             236        6507          107005       acad_union            82                  18                0.390                       9          True statutory_quotation
+             236        6507          107015       acad_union            82                  18                0.390                       9          True statutory_quotation
+             236        6507          107017 acad_institution            19                   9                0.368                       2          True statutory_quotation
+             236        6507          107018 acad_institution            19                   9                0.368                       2          True statutory_quotation
+             236        6507          107593       acad_union             7                   7                0.857                       2         False statutory_quotation
+             236        6507          107595       acad_union             7                   7                0.857                       2         False statutory_quotation
+             236        6507          107600       acad_union             7                  10                1.000                       6          True statutory_quotation
+             236        6507          107612 acad_institution             8                   8                0.250                       0          True statutory_quotation
+             236        6507          107626       acad_union             2                   7                0.500                       0         False statutory_quotation
+             236        6507          107813       acad_union            12                  14                0.917                       6          True statutory_quotation
+             236        6507          107844       acad_union             2                   6                1.000                       3          True statutory_quotation
+             236        6507          107885       acad_union             6                   8                0.000                       3          True      shared_wording
