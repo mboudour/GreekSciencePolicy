@@ -64,6 +64,8 @@ RULES = [
         r"\bγσεε\b", r"\bαδεδυ\b", r"\bολμε\b", r"\bδοε\b", r"\bσεβ\b", r"\bτεε\b", r"\bκεδε\b",
     ]),
 ]
+# three comments whose text identifies the speaker more precisely than the cue that triggered the rule
+MANUAL = {211778: "acad_institution", 378984: "acad_institution", 292739: "acad_union"}
 COMPILED = [(cat, re.compile("|".join(p))) for cat, p in RULES]
 # a first-person singular voice without any collective marker cannot be an academic body or union
 FIRST = re.compile(r"\b(ειμαι|εργαζομαι|παρακολουθω|πιστευω|θεωρω|γνωριζω|ζητω|προτεινω|εχω)\b")
@@ -98,6 +100,7 @@ def main():
     res = M["content"].map(classify)
     M["category"] = [r[0] for r in res]
     M["matched_term"] = [r[1] for r in res]
+    M["category"] = [MANUAL.get(i, c) for i, c in zip(M["comment_row_id"], M["category"])]
     M["n_words"] = M["content"].fillna("").str.split().str.len()
     M.drop(columns=["content"]).to_parquet(PROC / "comments_classified.parquet", index=False)
 
