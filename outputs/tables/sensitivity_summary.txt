@@ -1,13 +1,13 @@
 N 34017 pos 855 placebo 23.0 rate 0.0251 pl 0.00068
-ACAD n 164 inst 21 union 143 pos 16 inst pos 4 articles 87 bills 12 pos arts 11 pos bills 4
+ACAD n 164 inst 22 union 142 pos 16 inst pos 5 articles 87 bills 12 pos arts 11 pos bills 4
 pos per bill {'482': 3, '582': 3, '723': 3, '874': 7}
-rates {'acad_individual': 0.0339, 'acad_institution': 0.1905, 'acad_union': 0.0839, 'individual': 0.0225, 'other_organised': 0.0426, 'student': 0.0178} acad 0.0976
+rates {'acad_individual': 0.0339, 'acad_institution': 0.2273, 'acad_union': 0.0775, 'individual': 0.0225, 'other_organised': 0.0426, 'student': 0.0178} acad 0.0976
 placebo single draw by grp {'n': {'acad_individual': 1090, 'acad_org': 164, 'individual': 28687, 'other_organised': 3403, 'student': 673}, 'up': {'acad_individual': 37, 'acad_org': 16, 'individual': 645, 'other_organised': 145, 'student': 12}, 'pl': {'acad_individual': 0.0, 'acad_org': 1.0, 'individual': 8.0, 'other_organised': 13.0, 'student': 1.0}}
 main           0.0649 [0.0223,0.1076] p=0.0029
 no lnew        0.0586 [0.0156,0.1015] p=0.0075
 no controls    0.0636 [0.0252,0.1020] p=0.0012
 art FE         0.0486 [0.0074,0.0899] p=0.0208
-inst 0.1424 [-0.0227,0.3076] p=0.0909  union 0.0530 [0.0077,0.0983] p=0.0219
+inst 0.1852 [-0.0472,0.4175] p=0.1184  union 0.0452 [0.0086,0.0819] p=0.0155
 SCI n 4789 bills 51 acad 86 pos 10 raw acad 0.1163 ind 0.0196
 SCI   0.0710 [0.0031,0.1389] p=0.0405
 NSCI  0.0541 [-0.0024,0.1106] p=0.0607 n 29228 acad 78 pos 6
@@ -32,8 +32,8 @@ LOBO n 12 min 0.0490 max 0.0764 maxp 0.0171
 deletion l_org -0.0044 [-0.0695,0.0606] p=0.8943 arts with acad 90 deleted 3
 other del coefs {'l_ai': np.float64(0.354), 'l_oth': np.float64(0.306), 'l_st': np.float64(0.128), 'l_ind': np.float64(0.444)}
                     all     cu      r
-acad_institution     35     21  0.600
-acad_union          191    143  0.749
+acad_institution     36     22  0.611
+acad_union          190    142  0.747
 acad_individual    2129   1090  0.512
 student             863    673  0.780
 other_organised    4845   3403  0.702

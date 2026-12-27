@@ -1,0 +1,41 @@
+grp,consultation_id,article_id,comment_row_id,law_no,law_art_no,judgment
+acad_individual,723,20294,260250,4386,16.0,consistent with request
+acad_individual,723,20300,260304,4386,21.0,consistent with request
+acad_individual,582,16766,224516,4485,21.0,consistent with request
+acad_individual,164,4051,83621,5045,36.0,statutory or draft text
+acad_individual,874,23980,292734,4310,18.0,consistent with request
+acad_individual,582,16781,224740,4485,36.0,too short to judge
+acad_individual,402,11746,199744,4653,18.0,too short to judge
+acad_individual,582,16781,381041,4485,36.0,consistent with request
+acad_individual,582,16781,224726,4485,36.0,too short to judge
+acad_individual,164,4045,83506,5045,30.0,statutory or draft text
+individual,523,15373,379618,4547,10.0,name of body or unit
+individual,582,16778,224668,4485,33.0,statutory or draft text
+individual,582,16788,224799,4485,43.0,consistent with request
+individual,44,779,28203,5255,18.0,statutory or draft text
+individual,217,5928,105266,4982,11.0,consistent with request
+individual,523,15380,217993,4547,17.0,opposes enacted provision
+individual,523,15373,216505,4547,10.0,name of body or unit
+individual,1239,31771,434794,4407,18.0,statutory or draft text
+individual,1239,31771,434731,4407,18.0,statutory or draft text
+individual,1239,31771,434599,4407,18.0,statutory or draft text
+other_organised,723,20281,260122,4386,3.0,consistent with request
+other_organised,937,25624,302189,4194,6.0,statutory or draft text
+other_organised,1243,31861,435350,4624,2.0,statutory or draft text
+other_organised,78,1622,38748,5194,4.0,statutory or draft text
+other_organised,947,26059,305394,4150,33.0,consistent with request
+other_organised,204,5473,102889,4999,26.0,consistent with request
+other_organised,78,1647,38851,5194,29.0,statutory or draft text
+other_organised,969,26630,307375,4109,3.0,too short to judge
+other_organised,874,23986,292827,4310,24.0,consistent with request
+other_organised,78,1622,38751,5194,4.0,statutory or draft text
+student,482,14267,211719,4589,6.0,consistent with request
+student,538,15821,220788,4521,2.0,name of body or unit
+student,482,14267,211730,4589,6.0,consistent with request
+student,482,14267,211700,4589,6.0,name of body or unit
+student,514,15073,214746,4559,5.0,statutory or draft text
+student,582,16790,224814,4485,45.0,too short to judge
+student,482,14267,211724,4589,6.0,too short to judge
+student,482,14267,211703,4589,6.0,name of body or unit
+student,398,11494,376591,4662,39.0,statutory or draft text
+student,514,15073,379242,4559,5.0,statutory or draft text

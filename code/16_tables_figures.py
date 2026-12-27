@@ -81,7 +81,7 @@ def main():
     Mn = ministers(A)
 
     # comment-level data
-    U = pd.read_parquet(PROC / "comment_uptake.parquet")
+    U = pd.read_parquet(PROC / "comment_uptake.parquet") if (PROC / "comment_uptake.parquet").exists() else pd.read_csv(INTERIM / "comment_uptake.csv")
     U = U[U.government.isin(GOVS)].merge(Q, on="consultation_id", how="left").merge(Mn, on="consultation_id", how="left")
     U["cid"] = U.consultation_id.astype(str)
     U["art"] = U.cid + "_" + U.article_id.astype(str)
@@ -95,7 +95,8 @@ def main():
     U["G"] = pd.Categorical(U.government, GOVS)
 
     # article-level data
-    O = pd.read_parquet(PROC / "article_outcomes_v2.parquet").drop(columns=["cons_body", "law_body"])
+    O = (pd.read_parquet(PROC / "article_outcomes_v2.parquet").drop(columns=["cons_body", "law_body"])
+         if (PROC / "article_outcomes_v2.parquet").exists() else pd.read_csv(INTERIM / "article_outcomes_v2.csv"))
     O = O[O.government.isin(GOVS)].merge(Mn, on="consultation_id", how="left")
 
     # Table 1: sample
@@ -175,7 +176,7 @@ def main():
     U4 = U[U.acad_min.notna()]
     m1 = cluster("up ~ acad_org*acad_min + acad_any + lw + lown + lnew + sci + C(cid)", U4)
     m2 = cluster("up ~ acad_min + C(G) + C(ministry_code) + acad_org + acad_any + lw + lown + lnew + sci", U4, logit=True)
-    O4 = O[~O.coarse & O.acad_min.notna()].copy()
+    O4 = O[~O.coarse & O.matched & O.acad_min.notna() & O.change.notna()].copy()
     O4["cid"] = O4.consultation_id.astype(str); O4["lc"] = np.log1p(O4.n_comments)
     O4["lenz"] = np.log1p(O4.body_len); O4["sci"] = O4.sci.astype(int)
     m3 = cluster("change ~ lc*acad_min + sci + lenz + C(cid)", O4)
@@ -186,7 +187,7 @@ def main():
          f"Table 4. Ministers with an academic background ({int(A.merge(Mn).acad_min.sum())} of {len(A)} bills)")
 
     # Table A1: article change
-    O5 = O[~O.coarse].copy()
+    O5 = O[~O.coarse & O.matched & O.change.notna()].copy()
     O5["cid"] = O5.consultation_id.astype(str); O5["lc"] = np.log1p(O5.n_comments)
     O5["lenz"] = np.log1p(O5.body_len); O5["sci"] = O5.sci.astype(int); O5["G"] = pd.Categorical(O5.government, GOVS)
     m = cluster("change ~ lc*G + sci*G + lenz + C(cid)", O5)

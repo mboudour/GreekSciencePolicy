@@ -74,17 +74,17 @@
 | uptake, bill FE                         | acad_org          |     0.0386 |  -0.0111 |    0.0883 | 0.128  | 34017 |
 | uptake, bill FE                         | acad_org:acad_min |     0.036  |  -0.0414 |    0.1134 | 0.362  | 34017 |
 | uptake, logit, government + ministry FE | acad_min          |     0.3623 |  -0.4617 |    1.1863 | 0.3888 | 33937 |
-| article change, bill FE                 | lc                |     0.031  |   0.0224 |    0.0396 | 0      |  3562 |
-| article change, bill FE                 | lc:acad_min       |    -0.0111 |  -0.0352 |    0.013  | 0.3677 |  3562 |
+| article change, bill FE                 | lc                |     0.0272 |   0.0192 |    0.0352 | 0      |  3392 |
+| article change, bill FE                 | lc:acad_min       |    -0.0009 |  -0.0197 |    0.0179 | 0.9253 |  3392 |
 
 ## Table A1. Article change between draft and final law
 
 | model                   | term             |   estimate |   ci_low |   ci_high |      p |    n |
 |:------------------------|:-----------------|-----------:|---------:|----------:|-------:|-----:|
-| article change, bill FE | lc               |     0.034  |   0.0234 |    0.0446 | 0      | 3562 |
-| article change, bill FE | lc:G[T.Samaras]  |     0.0008 |  -0.0143 |    0.0158 | 0.918  | 3562 |
-| article change, bill FE | lc:G[T.Tsipras]  |    -0.0227 |  -0.0456 |    0.0002 | 0.0523 | 3562 |
-| article change, bill FE | sci              |    -0.0123 |  -0.0598 |    0.0351 | 0.6101 | 3562 |
-| article change, bill FE | sci:G[T.Samaras] |    -0.0313 |  -0.1013 |    0.0388 | 0.3821 | 3562 |
-| article change, bill FE | sci:G[T.Tsipras] |     0.0235 |  -0.0411 |    0.0882 | 0.4755 | 3562 |
-| article change, bill FE | lenz             |    -0.0501 |  -0.0606 |   -0.0396 | 0      | 3562 |
+| article change, bill FE | lc               |     0.0328 |   0.0228 |    0.0427 | 0      | 3392 |
+| article change, bill FE | lc:G[T.Samaras]  |    -0.0084 |  -0.0193 |    0.0024 | 0.1269 | 3392 |
+| article change, bill FE | lc:G[T.Tsipras]  |    -0.0152 |  -0.0332 |    0.0028 | 0.0971 | 3392 |
+| article change, bill FE | sci              |    -0.0113 |  -0.0482 |    0.0256 | 0.5483 | 3392 |
+| article change, bill FE | sci:G[T.Samaras] |    -0.0383 |  -0.0952 |    0.0186 | 0.1874 | 3392 |
+| article change, bill FE | sci:G[T.Tsipras] |     0.0205 |  -0.0256 |    0.0666 | 0.3829 | 3392 |
+| article change, bill FE | lenz             |    -0.0366 |  -0.0459 |   -0.0272 | 0      | 3392 |

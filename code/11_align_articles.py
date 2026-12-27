@@ -47,7 +47,15 @@ def norm(s):
     return re.sub(r"\s+", " ", s.replace("ς", "σ")).strip()
 
 
+PROMULGATION = re.compile(r"Παραγγέλλομε\s+τη\s+δημοσίευση", re.I)   # formula that ends every law
+HEADER = re.compile(r"^.*ΕΦΗΜΕΡΙ\S*\s+T?\s*ΗΣ\s+ΚΥΒΕΡΝΗΣΕΩΣ.*$|Τεύχος\s+[AΑ]['’΄]?\s*\d+/\d{1,2}\.\d{1,2}\.\d{4}\S*"
+                    r"|^\s*\*\d{10,}\*\s*$|^\s*ΤΕΥΧΟΣ ΠΡΩΤΟ.*$", re.M)                 # page headers and footers
+
+
 def clean_law(text):
+    m = PROMULGATION.search(text)
+    text = text[:m.start()] if m else text             # drop signatures, seal and printing-house text
+    text = HEADER.sub("\n", text)
     text = re.sub(r"-\s*\n\s*", "", text)          # hyphenated line breaks
     return NOISE.sub("", text)
 
@@ -144,7 +152,7 @@ def main():
                         "body_len": len(cb[i].split()), "matched": matched, "match_score": round(float(sc), 3),
                         "law_art_no": law[j]["law_art_no"] if matched else None,
                         "law_title": law[j]["law_title"][:200] if matched else None,
-                        "change": round(change(a["body_text"], law[j]["law_body"]), 3) if matched else 1.0,
+                        "change": round(change(a["body_text"], law[j]["law_body"]), 3) if matched else None,
                         "deleted": not matched,
                         "cons_body": a["body_text"], "law_body": law[j]["law_body"] if matched else None})
         n_m = len(match)
